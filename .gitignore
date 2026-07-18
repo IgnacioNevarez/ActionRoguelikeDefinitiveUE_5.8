@@ -1,0 +1,59 @@
+# IDE and per-user files
+.vs/
+.vscode/
+.idea/
+*.code-workspace
+.ignore
+.DS_Store
+
+# Generated IDE project files
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vsconfig
+*.xcodeproj
+*.xcworkspace
+
+# Compiled objects, libraries, and executables
+*.slo
+*.lo
+*.o
+*.obj
+*.gch
+*.pch
+*.so
+*.dylib
+*.dll
+*.lai
+*.la
+*.a
+*.lib
+*.exe
+*.out
+*.app
+*.ipa
+
+# Unreal Engine generated output and caches
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# Packaged build output, while retaining intentional icons and pak lists
+Build/*
+!Build/*/
+Build/*/**
+!Build/*/PakBlacklist*.txt
+!Build/**/*.ico
+
+# Generated map lighting data
+*_BuiltData.uasset
+
+# Imported source art is not required to run the Unreal project
+SourceArt/**/*.png
+SourceArt/**/*.tga
